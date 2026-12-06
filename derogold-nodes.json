@@ -1,13 +1,6 @@
 {
   "nodes": [
     {
-      "name": "CuveeCloud DeroGold",
-      "url": "derogold.cuvee.cloud",
-      "port": 443,
-      "ssl": true,
-      "cache": false
-    },
-    {
       "name": "Bot.Tips",
       "url": "dego.bot.tips",
       "port": 80,
