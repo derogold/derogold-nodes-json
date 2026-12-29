@@ -13,6 +13,13 @@
       "port": 443,
       "ssl": true,
       "cache": false
+    },
+    {
+      "name": "0z.network - SSL",
+      "url": "dego-node-rpc.0z.network",
+      "port": 443,
+      "ssl": true,
+      "cache": false
     }
   ]
 }
