@@ -20,6 +20,13 @@
       "port": 443,
       "ssl": true,
       "cache": false
+    },
+    {
+      "name": "DeroGold Wallet Sync (no sends)",
+      "url": "wallet-sync.derogold.online",
+      "port": 443,
+      "ssl": true,
+      "cache": false
     }
   ]
 }
